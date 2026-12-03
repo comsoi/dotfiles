@@ -58,6 +58,6 @@ hl.bind("CTRL + ALT + up", hypr.media.volume_up, { locked = true, repeating = tr
 hl.bind("CTRL + ALT + down", hypr.media.volume_down, { locked = true, repeating = true })
 
 -- Snipaste
-hl.bind("F1", hypr.dsp.exec("Snipaste snip"))
-hl.bind("F3", hypr.dsp.exec("Snipaste paste"))
+-- hl.bind("F1", hypr.dsp.exec("Snipaste snip"))
+-- hl.bind("F3", hypr.dsp.exec("Snipaste paste"))
 
